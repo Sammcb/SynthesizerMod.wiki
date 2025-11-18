@@ -10,7 +10,7 @@ A mod about rediscovering the most powerful block in Minecraft. Learn to manipul
 
 <img width="54" alt="echo_star" src="https://user-images.githubusercontent.com/6313992/192170375-b0c86067-d03b-44ea-8198-5472396d1f04.png">
 
-*Strange sounds emanate from it*
+*Strange sounds emanate from it.*
 
 Combining Echo Shards with the destructive force of a Nether Star. What could go wrong?
 
@@ -22,7 +22,7 @@ Combining Echo Shards with the destructive force of a Nether Star. What could go
 
 <img width="54" alt="echo_flower" src="https://user-images.githubusercontent.com/6313992/192170495-528c904c-c9bb-484a-8297-133d7a5a70fb.png">
 
-*A mysterious flower. Cannot be planted*
+*A mysterious flower. Cannot be planted.*
 
 The living, growing embodiment of teleportation, the Chorus Flower, takes a new shape when interacting with the strange sound vibrations emanating from Echo Shards.
 
@@ -34,19 +34,19 @@ The living, growing embodiment of teleportation, the Chorus Flower, takes a new 
 
 <img width="54" alt="echo_ingot" src="https://user-images.githubusercontent.com/6313992/192170615-95ff5877-e2db-4ca7-b957-3a5527f06107.png">
 
-*Metal wrapped in sound*
+*Metal wrapped in sound.*
 
-Forging a new metal from the block of ancient debris and solidified sound.
+Forging a new metal from rare underground crystals, ingots of ancient debris, and solidified sound.
 
 #### Recipe
 
-<img width="377" alt="echo_ingot_recipe" src="https://user-images.githubusercontent.com/6313992/192170674-a3cd1a83-977b-448b-87a7-a23abdc6e0fb.png">
+<img width="331" alt="echo_ingot_recipe" src="https://github.com/user-attachments/assets/64f872cd-9f0f-4a2c-a524-309cb95fb633" />
 
 ### Tuner
 
 <img width="54" alt="tuner" src="https://user-images.githubusercontent.com/6313992/192170696-03e79b4b-cfad-4e5f-a4e9-cf037cd79d65.png">
 
-*Interact with the Synthesizer while sneaking to cycle the amount it generates every `n` tick(s) (see [config](#config))*
+*Interact with the Synthesizer while sneaking to cycle the amount.*
 
 A tool to warp, shape, and weave sound.
 
@@ -60,7 +60,7 @@ A tool to warp, shape, and weave sound.
 
 <img width="54" alt="echo_block" src="https://user-images.githubusercontent.com/6313992/192170752-d10cde6b-7aa2-4d6e-8889-d24d77dccd82.png">
 
-*It hums softly*
+*It hums softly.*
 
 A pulsating, living metal.
 
@@ -72,9 +72,9 @@ A pulsating, living metal.
 
 <img width="54" alt="synthesizer" src="https://user-images.githubusercontent.com/6313992/192170822-4ec72f02-8b37-4c39-9b86-36afa6eb767f.png">
 
-*Use an item on the block to start synthesizing it. Requires an air block below to synthesize items. Can be toggled with redstone. Place a carpet on top to silence the sound effects*
+*Use an item on the block to start synthesizing it. Requires an air block below to synthesize items. Can be toggled with redstone. Items are generated every `x` tick(s).*
 
-The most powerful device. Produces `x` amount of items every `n` ticks, where `x` is determined by the tier and `n` is determined by the delay (see [config](#config)).
+The most powerful device. Produces `x` amount of items every `n` ticks, where `x` is determined by the tier and `n` is determined by the delay. Place a carpet on top to silence the sound effects and hide the particle effects.
 
 #### Recipe
 
@@ -101,7 +101,7 @@ This is the default config:
 }
 ```
 
-* `allow` specifies whether the `items` list is an allowlist or a denylist
-* `items` is a list of either allowed or disallowed items. Can accept item IDs (i.e. `"minecraft:diamond"`) or tags (i.e. `"#minecraft:logs"`)
-* `tiers` is a dictionary corresponding to the `tier` values of the [Synthesizer block](#synthesizer). Setting a tier's value to less than 1 disables the tier (except for wood, which will default to `1`)
-* `delay` is the number of ticks it takes to generate `n` items (where `n` is the amount determined by the tier). There are `20` ticks per second
+- `allow` specifies whether the `items` list is an allowlist or a denylist.
+- `items` is a list of either allowed or disallowed items. Can accept item IDs (i.e. `"minecraft:diamond"`) or tags (i.e. `"#minecraft:logs"`).
+- `tiers` is a dictionary corresponding to the `tier` values of the [Synthesizer block](#synthesizer). Setting a tier's value to less than `1` will default it to `1`.
+- `delay` is the number of ticks it takes to generate `n` items (where `n` is the amount determined by the tier). There are `20` ticks per second.
