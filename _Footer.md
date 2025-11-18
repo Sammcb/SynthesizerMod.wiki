@@ -1,1 +1,0 @@
-&copy; 2022 &centerdot; Samuel McBroom
