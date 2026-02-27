@@ -1,4 +1,4 @@
-# Synthesize
+# Synthesizer
 
 ## About
 
